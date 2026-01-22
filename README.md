@@ -1,5 +1,5 @@
 # 💫 About Me:
-I'm currently pursuing 6th sem BE in CSE, <br>I'm currently learning DSA, Did some Web Development.
+I'm currently pursuing 6th sem BE in CSE, <br>Currently learning DSA, Did some Web Development.
 
 
 ## 🌐 Socials:
