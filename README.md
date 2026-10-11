@@ -1,7 +1,7 @@
 # 💫 About Me:
 Hello!👋 <br>
 It's Chinmay here<br>
-I'm currently pursuing 6th sem BE in CSE, <br>Currently learning DSA, Did some Web Development.
+I'm currently pursuing 7th sem BE in CSE, <br>Currently learning DSA, Did some Web Development.
 
 
 ## 🌐 Socials:
